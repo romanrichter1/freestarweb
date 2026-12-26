@@ -94,7 +94,9 @@
     const status = document.getElementById("form-status");
 
     if (form && status) {
-        form.addEventListener("submit", (event) => {
+        const button = form.querySelector('button[type="submit"]');
+
+        form.addEventListener("submit", async (event) => {
             event.preventDefault();
 
             if (!form.checkValidity()) {
@@ -103,23 +105,30 @@
                 return;
             }
 
-            const data = new FormData(form);
-            const name = String(data.get("name") || "").trim();
-            const email = String(data.get("email") || "").trim();
-            const phone = String(data.get("phone") || "").trim();
-            const message = String(data.get("message") || "").trim();
-            const lines = [
-                `Jméno: ${name}`,
-                `E-mail: ${email}`,
-                phone ? `Telefon: ${phone}` : "",
-                "",
-                message
-            ].filter(Boolean);
+            button.disabled = true;
+            status.textContent = "Odesílám zprávu...";
 
-            const subject = encodeURIComponent(`Dotaz z webu Autocamp Free Star - ${name}`);
-            const body = encodeURIComponent(lines.join("\n"));
-            status.textContent = "Otevírám e-mailového klienta s připravenou zprávou.";
-            window.location.href = `mailto:autocamp@freestar.cz?subject=${subject}&body=${body}`;
+            try {
+                const response = await fetch("https://freestarbookingsystem.vercel.app/api/public/dotaz", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(Object.fromEntries(new FormData(form)))
+                });
+                const result = await response.json().catch(() => ({}));
+
+                if (response.ok) {
+                    form.reset();
+                    status.textContent = "Děkujeme, zprávu máme. Brzy se vám ozveme.";
+                } else if (response.status < 500 && result.error) {
+                    status.textContent = result.error;
+                } else {
+                    throw new Error(String(response.status));
+                }
+            } catch {
+                status.textContent = "Zprávu se nepodařilo odeslat. Napište nám prosím na autocamp@freestar.cz nebo zavolejte na 776 230 887.";
+            } finally {
+                button.disabled = false;
+            }
         });
     }
 })();
