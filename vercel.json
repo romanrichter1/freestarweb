@@ -4,6 +4,11 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/onlinecheckin",
+      "destination": "https://freestarbookingsystem.vercel.app/checkin",
+      "permanent": false
+    },
+    {
       "source": "/admin/:path*",
       "destination": "https://freestarbookingsystem.vercel.app/",
       "permanent": false
