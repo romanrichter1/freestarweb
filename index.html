@@ -430,7 +430,7 @@
 
                 <form class="contact-form reveal" id="contact-form" novalidate>
                     <h3>Napište nám</h3>
-                    <p class="form-help">Formulář má produkční validaci na straně prohlížeče. Backend pro odesílání je potřeba napojit podle cílového hostingu.</p>
+                    <p class="form-help">Napište nám termín, typ ubytování a počet osob. Ozveme se vám e-mailem nebo telefonicky.</p>
                     <div class="field">
                         <label for="name">Jméno a příjmení</label>
                         <input type="text" id="name" name="name" autocomplete="name" minlength="2" required placeholder="Vaše jméno">
@@ -447,7 +447,11 @@
                         <label for="message">Zpráva</label>
                         <textarea id="message" name="message" rows="5" minlength="10" required placeholder="Napište termín, typ ubytování a počet osob..."></textarea>
                     </div>
-                    <button class="button" type="submit">Zkontrolovat a připravit zprávu</button>
+                    <div style="position:absolute;left:-9999px" aria-hidden="true">
+                        <label for="web">Toto pole nevyplňujte</label>
+                        <input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+                    </div>
+                    <button class="button" type="submit">Odeslat zprávu</button>
                     <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
                 </form>
             </div>
