@@ -34,6 +34,30 @@
         window.lucide.createIcons();
     }
 
+    // Rezervační formulář běží v rámu ze systému kempu. Posílá jen svou výšku a místo, kam odrolovat.
+    const bookingFrame = document.querySelector("[data-booking-frame]");
+
+    if (bookingFrame) {
+        const bookingOrigin = new URL(bookingFrame.src).origin;
+
+        window.addEventListener("message", (event) => {
+            if (event.origin !== bookingOrigin || event.source !== bookingFrame.contentWindow || event.data?.freestar !== "rezervace") return;
+            const { height, top } = event.data;
+
+            if (Number.isFinite(height)) {
+                bookingFrame.style.height = `${Math.min(Math.max(height, 200), 6000)}px`;
+            }
+
+            if (Number.isFinite(top)) {
+                const offset = (header ? header.offsetHeight : 0) + 16;
+                window.scrollTo({ top: bookingFrame.getBoundingClientRect().top + window.scrollY + top - offset });
+            }
+        });
+
+        // Formulář se mohl načíst dřív než tento skript.
+        bookingFrame.contentWindow.postMessage({ freestar: "vyska" }, "*");
+    }
+
     const revealItems = document.querySelectorAll(".reveal");
     if ("IntersectionObserver" in window) {
         const observer = new IntersectionObserver((entries) => {
