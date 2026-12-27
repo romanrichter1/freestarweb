@@ -617,6 +617,11 @@
             }
             #hv-launcher { bottom: 16px; right: 16px; }
         }
+        /* Na užších displejích by bublina překrývala tlačítka rezervačního formuláře. */
+        #hv-launcher { transition: opacity .2s, visibility .2s; }
+        @media (max-width: 1023px) {
+            #hv-launcher.hv-away { opacity: 0; visibility: hidden; }
+        }
     </style>
     <script>
         (function() {
@@ -644,6 +649,14 @@
                 teaser.style.display = 'none';
                 badge.style.display = 'none';
             });
+
+            // Bublina uhne, dokud je dole na obrazovce rezervační formulář.
+            var booking = document.querySelector('.booking-box');
+            if (booking && 'IntersectionObserver' in window) {
+                new IntersectionObserver(function(entries) {
+                    launcher.classList.toggle('hv-away', entries[entries.length - 1].isIntersecting);
+                }, { rootMargin: '-65% 0px 0px 0px' }).observe(booking);
+            }
 
             // Zavření z iframe (klik na X uvnitř chatu)
             window.addEventListener('message', function(e) {
