@@ -760,16 +760,17 @@ ul {
     background: #fffdf8;
 }
 
-#BetriaBox:empty::before {
-    content: "Rezervační modul se zobrazí po načtení externí služby Batia.";
-    display: grid;
-    min-height: 190px;
-    place-items: center;
-    border: 1px dashed rgba(31, 58, 37, 0.3);
-    border-radius: var(--radius);
-    padding: 1rem;
+/* Výšku nastavuje main.js podle zpráv z rezervačního formuláře */
+.booking-frame {
+    display: block;
+    width: 100%;
+    height: 700px;
+    border: 0;
+}
+
+.booking-help {
+    margin: 1rem 0 0;
     color: var(--muted);
-    text-align: center;
 }
 
 .contact-list {

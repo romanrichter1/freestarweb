@@ -26,11 +26,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/styles.css?v=15">
+    <link rel="stylesheet" href="assets/css/styles.css?v=16">
 
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
-    <script src="https://api.batia.cz/js/btr-basic-api.js" defer></script>
-    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/main.js?v=16" defer></script>
 
     <script type="application/ld+json">
     {
@@ -403,12 +402,13 @@
                 <div class="section-heading reveal">
                     <p class="section-label">Rezervace</p>
                     <h2 id="booking-title">Online rezervace pobytu</h2>
-                    <p>Vyberte termín a typ ubytování. Rezervační modul se načítá přes systém Batia.</p>
+                    <p>Vyberte termín a ukážeme vám volné ubytování i s cenou.</p>
                 </div>
                 <div class="booking-box reveal">
-                    <div id="BetriaBox" btrDataId="147" btrDataLang="1" btrDataCur="CZK" aria-label="Rezervační systém Autocamp Free Star"></div>
+                    <iframe class="booking-frame" src="https://freestarbookingsystem.vercel.app/rezervace" title="Rezervace pobytu" data-booking-frame></iframe>
                     <noscript>Pro online rezervaci je potřeba mít v prohlížeči povolený JavaScript.</noscript>
                 </div>
+                <p class="booking-help">Raději po telefonu? Zavolejte na <a href="tel:+420776230887">776 230 887</a>. Když se formulář nezobrazí, <a href="https://freestarbookingsystem.vercel.app/rezervace" target="_blank" rel="noopener">otevřete ho v novém okně</a>.</p>
             </div>
         </section>
 
@@ -617,6 +617,11 @@
             }
             #hv-launcher { bottom: 16px; right: 16px; }
         }
+        /* Na užších displejích by bublina překrývala tlačítka rezervačního formuláře. */
+        #hv-launcher { transition: opacity .2s, visibility .2s; }
+        @media (max-width: 1023px) {
+            #hv-launcher.hv-away { opacity: 0; visibility: hidden; }
+        }
     </style>
     <script>
         (function() {
@@ -644,6 +649,14 @@
                 teaser.style.display = 'none';
                 badge.style.display = 'none';
             });
+
+            // Bublina uhne, dokud je dole na obrazovce rezervační formulář.
+            var booking = document.querySelector('.booking-box');
+            if (booking && 'IntersectionObserver' in window) {
+                new IntersectionObserver(function(entries) {
+                    launcher.classList.toggle('hv-away', entries[entries.length - 1].isIntersecting);
+                }, { rootMargin: '-65% 0px 0px 0px' }).observe(booking);
+            }
 
             // Zavření z iframe (klik na X uvnitř chatu)
             window.addEventListener('message', function(e) {
