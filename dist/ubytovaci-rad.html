@@ -74,6 +74,20 @@
         .gdpr-content .gdpr-box p {
             margin: 0;
         }
+        .gdpr-langs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 1.2rem;
+            margin-bottom: 1.2rem;
+        }
+        .gdpr-langs a {
+            color: var(--green-950);
+            padding: 0.35rem 0;
+        }
+        .gdpr-langs [aria-current] {
+            font-weight: 700;
+            text-decoration: none;
+        }
     </style>
 </head>
 <body>
@@ -87,7 +101,7 @@
             <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Otevřít menu">
                 <i data-lucide="menu" aria-hidden="true"></i>
             </button>
-            <ul class="nav-menu" id="primary-navigation" role="list">
+            <ul class="nav-menu" id="primary-navigation" role="list" data-nav-menu>
                 <li><a href="index.html#accommodation">Ubytování</a></li>
                 <li><a href="galerie.html">Galerie</a></li>
                 <li><a href="index.html#pricing">Ceník</a></li>
@@ -100,6 +114,12 @@
     <main id="main-content">
         <div class="container">
             <div class="gdpr-content">
+                <nav class="gdpr-langs" aria-label="Jazyk">
+                    <a href="ubytovaci-rad.html" lang="cs" hreflang="cs" aria-current="page">Čeština</a>
+                    <a href="ubytovaci-rad-en.html" lang="en" hreflang="en">English</a>
+                    <a href="ubytovaci-rad-de.html" lang="de" hreflang="de">Deutsch</a>
+                    <a href="ubytovaci-rad-pl.html" lang="pl" hreflang="pl">Polski</a>
+                </nav>
                 <h1>Ubytovací řád</h1>
                 <span class="gdpr-updated">Autocamp Free Star · Účinnost od 1. 1. 2026</span>
 
