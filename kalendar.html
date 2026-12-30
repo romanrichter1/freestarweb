@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#2f5233">
-    <title>Kalendář akcí | Autocamp Free Star Strachotín</title>
+    <title>Kalendář akcí 2027 | Autocamp Free Star Strachotín</title>
     <meta name="description" content="Přehled akcí a programu v okolí Autocampu Free Star — koncerty, festivaly, degustace vín a výlety na jižní Moravě.">
     <link rel="canonical" href="https://www.freestar.cz/kalendar.html">
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
@@ -236,7 +236,7 @@
             position: relative;
         }
         .event-card--featured::before {
-            content: "★ V NAŠEM KEMPU";
+            content: "★ U NÁS VE STRACHOTÍNĚ";
             position: absolute;
             top: -1px;
             right: 12px;
@@ -250,6 +250,8 @@
         }
         .event-card--featured .event-date { background: var(--green-800); }
         .event-card--featured .event-tag { color: var(--green-800); }
+
+        @media (max-width: 480px) { .event-card--featured .event-body { padding-top: 1.7rem; } }
 
         /* empty state */
         .events-empty {
@@ -293,8 +295,8 @@
         <section class="section calendar-hero" aria-labelledby="calendar-title">
             <div class="container section-heading reveal">
                 <p class="section-label">Program v okolí kempu</p>
-                <h1 id="calendar-title">Kalendář akcí</h1>
-                <p>Koncerty, festivaly, degustace vín a výlety na jižní Moravě — vše dostupné z kempu Free Star.</p>
+                <h1 id="calendar-title">Kalendář akcí 2027</h1>
+                <p>Koncerty, festivaly, degustace vín a výlety na jižní Moravě — vše dostupné z kempu Free Star. Termíny určují pořadatelé, před cestou si je prosím ověřte.</p>
             </div>
         </section>
 
@@ -329,444 +331,1152 @@
                 <!-- Events grid -->
                 <div class="events-grid" id="events-grid">
 
-                    <!-- ══ ČERVENEC ══ -->
-                    <div class="month-label" data-month="cervenec"><h2>Červenec 2026</h2></div>
+                    <!-- ══ DUBEN ══ -->
+                    <div class="month-label" data-month="duben"><h2>Duben 2027</h2></div>
 
-                    <!-- 2.7. Letní degustace vín -->
-                    <article class="event-card reveal" data-cat="gastro" data-month="cervenec">
+                    <article class="event-card reveal" data-cat="vylety" data-month="duben">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">2</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Čt</span>
+                            <span class="event-date__day">17</span>
+                            <span class="event-date__month">Dub</span>
+                            <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
-                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Víno &amp; Gastro</span>
-                            <h3 class="event-title">Letní degustace vín</h3>
+                            <span class="event-tag"><i data-lucide="bike" width="11" height="11" aria-hidden="true"></i> Výlet</span>
+                            <h3 class="event-title">Putování pálavskými vinicemi</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 2. 7. – 27. 8.</span>
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Hustopeče</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 17. 4. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Dolní Věstonice</span>
                             </div>
-                            <p class="event-desc">Celosezónní degustace vín na vinotéce vinařů Hustopečska. Ochutnávejte místní odrůdy po celé prázdniny.</p>
+                            <p class="event-desc">Procházka po značené trase mezi vinicemi pod Pálavou, od 10 do 17 hodin.</p>
+                            <a class="event-link" href="https://naupatipalavy.cz/en/events" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
                         </div>
                     </article>
 
-                    <!-- 3.7. Adam Ďurica @ Sonberk -->
+                    <article class="event-card reveal" data-cat="gastro" data-month="duben">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">17</span>
+                            <span class="event-date__month">Dub</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Jarní tůlání po Pulgarských sklepech</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 17. 4. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Bulhary</span>
+                            </div>
+                            <p class="event-desc">Jarní otevřené sklepy v Bulharech, kousek od Lednicko-valtického areálu.</p>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="duben">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">23–24</span>
+                            <span class="event-date__month">Dub</span>
+                            <span class="event-date__day-name">Pá–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Víno &amp; Gastro</span>
+                            <h3 class="event-title">Mikulovská přehlídka vín</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 23. – 24. 4. (pátek – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Náměstí, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Ochutnávka vín z Mikulovska přímo na náměstí. Začíná v pátek v 18 hodin.</p>
+                            <a class="event-link" href="https://mikulovskakulturni.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="duben">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">24</span>
+                            <span class="event-date__month">Dub</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Den otevřených sklepů Pavlov</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 24. 4. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Pavlov</span>
+                            </div>
+                            <p class="event-desc">Pavlovští vinaři otevírají sklepy pod Děvičkami od 10 do 19 hodin.</p>
+                            <a class="event-link" href="https://www.vinaripavlov.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ══ KVĚTEN ══ -->
+                    <div class="month-label" data-month="kveten"><h2>Květen 2027</h2></div>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">1</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Májové otevřené sklepy</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 1. 5. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Velké Pavlovice</span>
+                            </div>
+                            <p class="event-desc">První máj ve sklepech s novými víny ročníku 2026.</p>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">1</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Music of Mikulov</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 1. 5. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Náměstí, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Prvomájový program na mikulovském náměstí, od 12 hodin.</p>
+                            <a class="event-link" href="https://mikulovskakulturni.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="kveten">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">7–8</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">Pá–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Víno &amp; Gastro</span>
+                            <h3 class="event-title">60. Valtické vinné trhy</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 7. – 8. 5. (pátek – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Jízdárna zámku, Valtice</span>
+                            </div>
+                            <p class="event-desc">Jubilejní šedesátý ročník vinných trhů v zámecké jízdárně.</p>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="kveten">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">7–9</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">Pá–Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Přehlídka otevřených sklepů</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 7. – 9. 5. (pátek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Březí a Dolní Dunajovice</span>
+                            </div>
+                            <p class="event-desc">Šestnáctý ročník: tři dny ve sklepech dvou sousedních vinařských obcí.</p>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="kveten">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">14–16</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">Pá–Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Slavnosti</span>
+                            <h3 class="event-title">Slavnosti města Mikulov</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 14. – 16. 5. (pátek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Centrum Mikulova</span>
+                            </div>
+                            <p class="event-desc">Třídenní městské slavnosti v historickém centru. Začínají v pátek v 16 hodin.</p>
+                            <a class="event-link" href="https://slavnostimestamikulov.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="vylety" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">15</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="bike" width="11" height="11" aria-hidden="true"></i> Výlet</span>
+                            <h3 class="event-title">Májové putování okolím Modrých hor</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 15. 5. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Start: sokolovna, Velké Pavlovice</span>
+                            </div>
+                            <p class="event-desc">Na kole 30 nebo 45 km, pěšky 16 km mezi vinařskými obcemi. Registrace od 9 do 11 hodin.</p>
+                            <a class="event-link" href="https://vinarske.stezky.cz/krajem-vina/majove-putovani-okolim-modrych-hor-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Trasy a registrace
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">21</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Kultura</span>
+                            <h3 class="event-title">Muzejní noc na zámku</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 21. 5. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Zámek Mikulov</span>
+                            </div>
+                            <p class="event-desc">Večer v zámeckém areálu, začátek v 18 hodin.</p>
+                            <a class="event-link" href="https://www.zamek-mikulov.cz/aktualni-akce/59-muzejni-noc-na-zamku-mikulov" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="kveten">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">28–30</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">Pá–Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
+                            <h3 class="event-title">Křehký Mikulov</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 28. – 30. 5. (pátek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Zámek Mikulov</span>
+                            </div>
+                            <p class="event-desc">Moravský festival umění a designu v prostorách zámku.</p>
+                            <a class="event-link" href="https://www.zamek-mikulov.cz/aktualni-akce/60-krehky-mikulov-moravsky-festival-art-designu" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="vylety" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">29</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="bike" width="11" height="11" aria-hidden="true"></i> Výlet</span>
+                            <h3 class="event-title">Na kole a pěšky za vůní Pálavy</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 29. 5. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Pálava</span>
+                            </div>
+                            <p class="event-desc">Putování pálavskými vinicemi ze série Krajem vína, od 9 hodin.</p>
+                            <a class="event-link" href="https://vinarske.stezky.cz/krajem-vina/na-kole-pesky-za-vuni-palavy-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Trasy a registrace
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">29</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">90's KISSPARTY live</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 29. 5. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Hudba devadesátých let pod širým nebem, od 15 hodin.</p>
+                            <a class="event-link" href="https://www.facebook.com/events/1465962744788169/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="kveten">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">30</span>
+                            <span class="event-date__month">Kvě</span>
+                            <span class="event-date__day-name">Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Pro děti</span>
+                            <h3 class="event-title">Den dětí v Mikulově</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 30. 5. (neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Odpoledne pro rodiny s dětmi, od 14 hodin.</p>
+                            <a class="event-link" href="https://mikulovskakulturni.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ══ ČERVEN ══ -->
+                    <div class="month-label" data-month="cerven"><h2>Červen 2027</h2></div>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="cerven">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">12</span>
+                            <span class="event-date__month">Čvn</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Jarní otevřené sklepy Věstonice</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 12. 6. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Dolní a Horní Věstonice</span>
+                            </div>
+                            <p class="event-desc">Osmnáct sklepů ve dvou obcích hned na druhém břehu jezera.</p>
+                            <a class="event-link" href="https://naupatipalavy.cz/en/events" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="cerven">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">16–19</span>
+                            <span class="event-date__month">Čvn</span>
+                            <span class="event-date__day-name">St–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Pro děti</span>
+                            <h3 class="event-title">Knihopásek — festival dětské knihy</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 16. – 19. 6. (středa – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Centrum Mikulova</span>
+                            </div>
+                            <p class="event-desc">Čtyři dny s knížkami pro děti i rodiče.</p>
+                            <a class="event-link" href="https://www.mikulov.knihovna.cz/knihopasek/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="cerven">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">18</span>
+                            <span class="event-date__month">Čvn</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Rock in Mikulov</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 18. 6. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Rockový festival pod širým nebem, od 14 hodin.</p>
+                            <a class="event-link" href="https://www.rockin.cz/mikulov/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Program a vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="cerven">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">26</span>
+                            <span class="event-date__month">Čvn</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Místní tradice</span>
+                            <h3 class="event-title">Krojované hody Mikulov</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 26. 6. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Centrum Mikulova</span>
+                            </div>
+                            <p class="event-desc">Tradiční hody v krojích, začátek ve 13.30.</p>
+                            <a class="event-link" href="https://mikulovskakulturni.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ══ ČERVENEC ══ -->
+                    <div class="month-label" data-month="cervenec"><h2>Červenec 2027</h2></div>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">2</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
+                            <h3 class="event-title">Jelen — Vinařství Sonberk</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 2. 7. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
+                            </div>
+                            <p class="event-desc">Písničky, které zná každý, tentokrát s výhledem na vinice a Pálavu.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2686-jelen-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">2–3</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">Pá–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
+                            <h3 class="event-title">La Strada</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 2. – 3. 7. (pátek – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Centrum Mikulova</span>
+                            </div>
+                            <p class="event-desc">Dva dny pouličního umění v historickém centru.</p>
+                            <a class="event-link" href="https://www.facebook.com/lastradamikulov" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
                     <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
                         <div class="event-date" aria-hidden="true">
                             <span class="event-date__day">3</span>
                             <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Pá</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Adam Ďurica — Vinařství Sonberk</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
-                            </div>
-                            <p class="event-desc">Oblíbený slovenský zpěvák jako součást série letních koncertů ve vinicích pod Pálavou.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 4.7. Tata Bojs @ Sonberk -->
-                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">4</span>
-                            <span class="event-date__month">Čvc</span>
                             <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Tata Bojs — Vinařství Sonberk</h3>
+                            <h3 class="event-title">Jana Kirschner — Vinařství Sonberk</h3>
                             <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 3. 7. (sobota)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
                             </div>
-                            <p class="event-desc">Kultovní česká kapela s nezaměnitelným zvukem v jedinečném prostředí jihomoravských vinic.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Slovenská zpěvačka v létě mezi vinicemi.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2688-jana-kirschner-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
                             </a>
                         </div>
                     </article>
 
-                    <!-- 6.7. Letní kino -->
-                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
+                    <article class="event-card reveal" data-cat="gastro" data-month="cervenec">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">6</span>
+                            <span class="event-date__day">3</span>
                             <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Po</span>
+                            <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
-                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Kultura</span>
-                            <h3 class="event-title">Letní kino Hustopeče</h3>
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Mikulovské sklepy open</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 6. – 30. 7.</span>
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Hustopeče</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 3. 7. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Mikulov</span>
                             </div>
-                            <p class="event-desc">Venkovní letní promítání pod hvězdami po celý červenec. Příjemný večer pro celou rodinu.</p>
+                            <p class="event-desc">Den otevřených sklepů přímo v Mikulově, od 10 do 19 hodin.</p>
+                            <a class="event-link" href="https://www.vinarimikulovska.cz" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
                         </div>
                     </article>
 
-                    <!-- 11.7. Čechomor @ Sonberk -->
+                    <article class="event-card reveal" data-cat="gastro" data-month="cervenec">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">3</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Noční otevřené sklepy a Meruňkobraní</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 3. 7. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Velké Pavlovice</span>
+                            </div>
+                            <p class="event-desc">Meruňky a víno: večer ve velkopavlovických sklepech.</p>
+                        </div>
+                    </article>
+
                     <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">10</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Leoš Mareš a Staré Pecky</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 10. 7. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Letní večer pod širým nebem, od 20 hodin.</p>
+                            <a class="event-link" href="https://www.ticketportal.cz/event/Leos-Mares-a-Stare-Pecky-Mikulov" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
                         <div class="event-date" aria-hidden="true">
                             <span class="event-date__day">11</span>
                             <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">So</span>
+                            <span class="event-date__day-name">Ne</span>
                         </div>
                         <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Čechomor — Vinařství Sonberk</h3>
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Výtvarné umění</span>
+                            <h3 class="event-title">Mikulovské výtvarné sympozium „dílna“</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
-                            </div>
-                            <p class="event-desc">Legendární folk-rocková dvojice s moravskými kořeny přímo ve vinicích Pálavské oblasti.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 13.7. Výstava Mikulov -->
-                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">13</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Po</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Výstava</span>
-                            <h3 class="event-title">„Až já smutný pujdu na tú vojnu" — výstava</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 13. – 17. 7.</span>
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Muzeum Mikulov</span>
-                            </div>
-                            <p class="event-desc">Historická výstava přibližující vojenskou historii regionu v prostorách mikulovského muzea.</p>
-                        </div>
-                    </article>
-
-                    <!-- 15.7. Večerní zámek (každou středu) -->
-                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
-                        <div class="event-date event-date--sm" aria-hidden="true">
-                            <span class="event-date__day">Každou</span>
-                            <span class="event-date__month">středu</span>
-                            <span class="event-date__day-name">7 &amp; 8/26</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Kultura</span>
-                            <h3 class="event-title">Večerní zámek Mikulov</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> Každou středu v červenci a srpnu</span>
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Zámek Mikulov</span>
-                            </div>
-                            <p class="event-desc">Večerní prohlídky mikulovského zámku s jedinečnou atmosférou — jiný pohled na historii za soumraku.</p>
-                        </div>
-                    </article>
-
-                    <!-- 17.7. Anna K. @ Sonberk -->
-                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">17</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Pá</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Anna K. — Vinařství Sonberk</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
-                            </div>
-                            <p class="event-desc">Jedinečný ženský hlas české hudební scény v romantickém prostředí vinic za soumraku.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 17.-19.7. Festival Národy Podyjí -->
-                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">17</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Pá</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
-                            <h3 class="event-title">XVII. Festival Národy Podyjí</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 17. – 19. 7.</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 11. 7. – 7. 8.</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Mikulov</span>
                             </div>
-                            <p class="event-desc">Multižánrový folklorní a kulturní festival propojující národy a tradice Podyjské oblasti. Gastro, hudba, řemesla.</p>
+                            <p class="event-desc">34. ročník. Zahájení 11. 7. v 18 hodin na náměstí, slavnostní zakončení 7. 8. v 17 hodin.</p>
+                            <a class="event-link" href="http://www.artmikulov.cz/aktualni-rocnik.html" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
                         </div>
                     </article>
 
-                    <!-- 18.7. Mig 21 @ Sonberk -->
                     <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">18</span>
+                            <span class="event-date__day">16</span>
                             <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">So</span>
+                            <span class="event-date__day-name">Pá</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
                             <h3 class="event-title">Mig 21 — Vinařství Sonberk</h3>
                             <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 16. 7. (pátek)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
                             </div>
-                            <p class="event-desc">Slovenská rocková legenda s hity napříč generacemi. Ideální kombinace s pohárkem místního vína.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Česká kapela s hity napříč generacemi. K tomu sklenička místního vína.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2697-mig-21-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
                             </a>
                         </div>
                     </article>
 
-                    <!-- 18.7. Cyklovýlet Krajem vína -->
-                    <article class="event-card reveal" data-cat="vylety" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">18</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">So</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="bike" width="11" height="11" aria-hidden="true"></i> Výlet</span>
-                            <h3 class="event-title">Krajem vína — Na kole za vůní Pálavy</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Dolní Věstonice</span>
-                            </div>
-                            <p class="event-desc">Organizovaný cyklovýlet po vinařských stezkách Pálavské oblasti s výhledy na nádrže Nové Mlýny.</p>
-                        </div>
-                    </article>
-
-                    <!-- 21.7. Igor Orozovič -->
-                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">21</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Út</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Modré úterý</span>
-                            <h3 class="event-title">Igor Orozovič &amp; Co — koncert</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Podivín</span>
-                            </div>
-                            <p class="event-desc">Letní koncertní série Modré úterý — příjemný večer s jazzovými a bluesovými tóny v zahradním prostředí.</p>
-                        </div>
-                    </article>
-
-                    <!-- 24.7. 4 Tenoři @ Sonberk -->
-                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">24</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Pá</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">4 Tenoři — Vinařství Sonberk</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
-                            </div>
-                            <p class="event-desc">Čtyři přední čeští tenoři spojí operní árie s populárními melodiemi pod letní oblohou nad vinicemi.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 24.-25.7. Moravský Parnas -->
                     <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">24</span>
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">16–18</span>
                             <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">Pá</span>
+                            <span class="event-date__day-name">Pá–Ne</span>
                         </div>
                         <div class="event-body">
-                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Divadelní festival</span>
-                            <h3 class="event-title">Moravský Parnas — Divadelní festival Mikulov</h3>
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
+                            <h3 class="event-title">Festival národy Podyjí</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 24. – 25. 7.</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 16. – 18. 7. (pátek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Centrum Mikulova</span>
+                            </div>
+                            <p class="event-desc">Hudba, jídlo a tradice národů, které žily a žijí v Podyjí.</p>
+                            <a class="event-link" href="https://www.facebook.com/FestivalNaroduPodyji" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="cervenec">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">23–24</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">Pá–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Víno &amp; Gastro</span>
+                            <h3 class="event-title">Mikulovský Prosecco Festival</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 23. – 24. 7. (pátek – sobota)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Zámek Mikulov</span>
                             </div>
-                            <p class="event-desc">Divadelní festival v historické kulise zámku Mikulov. Divadelní představení, performance a kulturní program na nádvoří.</p>
-                        </div>
-                    </article>
-
-                    <!-- 25.7. No Name @ Sonberk -->
-                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
-                        <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">25</span>
-                            <span class="event-date__month">Čvc</span>
-                            <span class="event-date__day-name">So</span>
-                        </div>
-                        <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">No Name — Vinařství Sonberk</h3>
-                            <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
-                            </div>
-                            <p class="event-desc">Slovenská pop-rocková kapela s hity jako „Nebo nad nami" v kouzelném prostředí letní vinice.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Dva dny bublinek na zámku. Začíná v pátek v 15 hodin.</p>
+                            <a class="event-link" href="https://www.facebook.com/events/1762636661513846/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
                             </a>
                         </div>
                     </article>
 
-                    <!-- 30.7. Strachotínské Hody -->
-                    <article class="event-card event-card--featured reveal" data-cat="kultura" data-month="cervenec">
+                    <article class="event-card reveal" data-cat="kultura" data-month="cervenec">
                         <div class="event-date event-date--sm" aria-hidden="true">
-                            <span class="event-date__day">31.7</span>
-                            <span class="event-date__month">–2.8.</span>
+                            <span class="event-date__day" style="white-space:nowrap">29–31</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">Čt–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
+                            <h3 class="event-title">Moravský Parnas</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 29. – 31. 7. (čtvrtek – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Mikulov</span>
+                            </div>
+                            <p class="event-desc">Festival barokního divadla v Mikulově.</p>
+                            <a class="event-link" href="https://www.facebook.com/profile.php?id=100066696684606" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card event-card--featured reveal" data-cat="kultura" data-month="cervenec">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">30</span>
+                            <span class="event-date__month">Čvc</span>
                             <span class="event-date__day-name">Pá–Ne</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Místní tradice</span>
-                            <h3 class="event-title">Strachotínské Hody</h3>
+                            <h3 class="event-title">Strachotínské krojované hody</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 31. 7. – 2. 8. (pátek – neděle)</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 30. 7. – 1. 8. (pátek – neděle)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Strachotín</span>
                             </div>
-                            <p class="event-desc">Krojované hody ve vesnici, kde se náš kemp nachází. Tradiční moravská slavnost s průvodem, hudbou a tancem přímo za branami kempu.</p>
+                            <p class="event-desc">Krojované hody ve vesnici, kde se náš kemp nachází. Stavění máje, dechovka, folklor i zábava.</p>
+                            <a class="event-link" href="https://www.strachotin.cz/aktualne/kulturni-kalendar/krojovane-hody-strachotin-307-182027-896cs.html" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
                         </div>
                     </article>
 
-                    <!-- 31.7. David Koller @ Sonberk -->
                     <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">31</span>
+                            <span class="event-date__day">30</span>
                             <span class="event-date__month">Čvc</span>
                             <span class="event-date__day-name">Pá</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">David Koller — Vinařství Sonberk</h3>
+                            <h3 class="event-title">Čechomor — Vinařství Sonberk</h3>
                             <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 30. 7. (pátek)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
                             </div>
-                            <p class="event-desc">Frontman Tublatanky David Koller solo — intimní večer s písněmi, které zná každý.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Moravské lidové písně v rockovém kabátě, přímo mezi vinicemi.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2707-cechomor-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
                             </a>
                         </div>
                     </article>
 
-                    <!-- ══ SRPEN ══ -->
-                    <div class="month-label" data-month="srpen"><h2>Srpen 2026</h2></div>
-
-                    <!-- 1.8. Kateřina Marie Tichá @ Sonberk -->
-                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">1</span>
-                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day">30</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Muzikály Naruby Open Air</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 30. 7. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Muzikálový večer pod širým nebem, od 17 hodin.</p>
+                            <a class="event-link" href="https://www.facebook.com/events/1198992325798495" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">31</span>
+                            <span class="event-date__month">Čvc</span>
                             <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Kateřina Marie Tichá — Vinařství Sonberk</h3>
+                            <h3 class="event-title">Chinaski — Vinařství Sonberk</h3>
                             <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 31. 7. (sobota)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
                             </div>
-                            <p class="event-desc">Výjimečný ženský hlas české pop-folk scény v letním prostředí vinic jihomoravského Podpálaví.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Chinaski poprvé v sérii Hudba na vinicích.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2711-chinaski-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
                             </a>
                         </div>
                     </article>
 
-                    <!-- 7.8. Monkey Business @ Sonberk -->
+                    <article class="event-card reveal" data-cat="hudba" data-month="cervenec">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">31</span>
+                            <span class="event-date__month">Čvc</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Votvírák Warm Up</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 31. 7. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Program v mikulovském amfiteátru, od 11 hodin.</p>
+                            <a class="event-link" href="https://www.facebook.com/events/2141801256701379" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ══ SRPEN ══ -->
+                    <div class="month-label" data-month="srpen"><h2>Srpen 2027</h2></div>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">5</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">Čt</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
+                            <h3 class="event-title">Souboj klavírů — Vinařství Sonberk</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 5. 8. (čtvrtek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
+                            </div>
+                            <p class="event-desc">Brousek a Brzobohatý u dvou klavírů, od 20 hodin.</p>
+                            <a class="event-link" href="https://xticket.cz/event/2715-souboj-klaviru-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">6</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
+                            <h3 class="event-title">UDG a Poletíme? — Vinařství Sonberk</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 6. 8. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
+                            </div>
+                            <p class="event-desc">Dvě kapely během jednoho večera ve vinicích.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2716-udg-poletime-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
                     <article class="event-card reveal" data-cat="hudba" data-month="srpen">
                         <div class="event-date" aria-hidden="true">
                             <span class="event-date__day">7</span>
                             <span class="event-date__month">Srp</span>
-                            <span class="event-date__day-name">Pá</span>
+                            <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Monkey Business — Vinařství Sonberk</h3>
+                            <h3 class="event-title">Adam Ďurica — Vinařství Sonberk</h3>
                             <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 7. 8. (sobota)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
                             </div>
-                            <p class="event-desc">Energická česká funk-soul kapela přináší taneční náladu do vinice. Nezapomenutelný letní večer.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Oblíbený slovenský zpěvák se na Sonberk vrací.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2720-adam-durica-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
                             </a>
                         </div>
                     </article>
 
-                    <!-- 8.8. Vernisáž Mikulov -->
-                    <article class="event-card reveal" data-cat="kultura" data-month="srpen">
+                    <article class="event-card reveal" data-cat="gastro" data-month="srpen">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">8</span>
+                            <span class="event-date__day">7</span>
                             <span class="event-date__month">Srp</span>
                             <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
-                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Kultura</span>
-                            <h3 class="event-title">Vernisáž — Mikulovské výtvarné symposium</h3>
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Noční otevřené sklepy Pavlov</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Zámek Mikulov</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 7. 8. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Pavlov</span>
                             </div>
-                            <p class="event-desc">Slavnostní zakončení výtvarného sympozia „Dílna" s vernisáží výstupních prací umělců v prostorách zámku.</p>
+                            <p class="event-desc">Pavlovské sklepy po setmění. Otevřeno od 17 hodin.</p>
+                            <a class="event-link" href="https://www.vinaripavlov.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
                         </div>
                     </article>
 
-                    <!-- 14.8. Olympic @ Sonberk -->
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">13</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
+                            <h3 class="event-title">Martina Pártlová — Vinařství Sonberk</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 13. 8. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
+                            </div>
+                            <p class="event-desc">Výrazný hlas a letní večer ve vinicích.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2723-martina-partlova-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">13</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">Pá</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Pražský výběr</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 13. 8. (pátek)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Legenda české rockové scény, začátek v 17 hodin. Předkapely Precedens a Krang.</p>
+                            <a class="event-link" href="https://www.brnokoncert.cz/prazsky-vyber-support-precedens-krang-mikulov-2027/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="srpen">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">13–15</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">Pá–Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
+                            <h3 class="event-title">Folklorní festival Dolní Dunajovice</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 13. – 15. 8. (pátek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Dolní Dunajovice</span>
+                            </div>
+                            <p class="event-desc">Víkend folkloru u tanečního parketu. Začíná v pátek v 16 hodin.</p>
+                            <a class="event-link" href="https://ffdd.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
                     <article class="event-card reveal" data-cat="hudba" data-month="srpen">
                         <div class="event-date" aria-hidden="true">
                             <span class="event-date__day">14</span>
                             <span class="event-date__month">Srp</span>
-                            <span class="event-date__day-name">Pá</span>
+                            <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
-                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
-                            <h3 class="event-title">Olympic — Vinařství Sonberk</h3>
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">ARRIVAL from Sweden — hudba ABBA</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 14. 8. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
                             </div>
-                            <p class="event-desc">Legendární česká rocková kapela uzavírá sérii Hudba na vinicích 2026. Večer plný hitů a skvělého vína.</p>
-                            <a class="event-link" href="https://xticket.cz" target="_blank" rel="noopener noreferrer">
-                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky na xticket.cz
+                            <p class="event-desc">Švédská show s písničkami ABBA, od 19.30.</p>
+                            <a class="event-link" href="https://www.brnokoncert.cz/arrival-from-sweden-the-music-of-abba-mikulov-2027/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
                             </a>
                         </div>
                     </article>
 
-                    <!-- ══ ZÁŘÍ ══ -->
-                    <div class="month-label" data-month="zari"><h2>Září 2026</h2></div>
-
-                    <!-- 12.9. Festival Symbióza -->
-                    <article class="event-card reveal" data-cat="kultura" data-month="zari">
+                    <article class="event-card reveal" data-cat="kultura" data-month="srpen">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">12</span>
-                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day">14</span>
+                            <span class="event-date__month">Srp</span>
                             <span class="event-date__day-name">So</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Festival</span>
-                            <h3 class="event-title">Festival Symbióza 2026</h3>
+                            <h3 class="event-title">Festival Sousedé</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Hustopeče</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 14. 8. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Náměstí, Mikulov</span>
                             </div>
-                            <p class="event-desc">Multižánrový kulturní festival spojující hudbu, umění, gastronomii a místní komunitu na konci léta.</p>
+                            <p class="event-desc">Folklorní festival na mikulovském náměstí, od 10 hodin.</p>
+                            <a class="event-link" href="https://nspalava.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
                         </div>
                     </article>
 
-                    <!-- 17.-19.9. Burčákové slavnosti -->
-                    <article class="event-card reveal" data-cat="gastro" data-month="zari">
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
                         <div class="event-date" aria-hidden="true">
-                            <span class="event-date__day">17</span>
+                            <span class="event-date__day">21</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba na vinicích</span>
+                            <h3 class="event-title">Vojtěch Dyk a D.Y.K. — Vinařství Sonberk</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 21. 8. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Sonberk, Popice</span>
+                            </div>
+                            <p class="event-desc">Závěr letních koncertů na Sonberku, od 20 hodin.</p>
+                            <a class="event-link" href="https://xticket.cz/koncert-festival/2734-vojtech-dyk-dyk-vinarstvi-sonberk-hudba-na-vinicich-2027" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">21</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Rock Flow</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 21. 8. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Premier, Harlej, Doga, Iné Kafe a další. Brány se otevírají ve 13 hodin.</p>
+                            <a class="event-link" href="https://rockflow.cz/mikulov" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Program a vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="srpen">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">27–28</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">Pá–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Festival</span>
+                            <h3 class="event-title">MikuLOVE</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 27. – 28. 8. (pátek – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Festival nepopulární hudby. Mimo jiné Iva Bittová, Načeva, Garáž a Zuby nehty.</p>
+                            <a class="event-link" href="https://www.facebook.com/events/2562168250921707" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="srpen">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">28</span>
+                            <span class="event-date__month">Srp</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Otevřené sklepy</span>
+                            <h3 class="event-title">Otevřené sklepy Bavory</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 28. 8. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Bavory</span>
+                            </div>
+                            <p class="event-desc">Den u bavorských vinařů pod Pálavou, od 9 hodin.</p>
+                            <a class="event-link" href="https://www.otevrenesklepybavory.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ══ ZÁŘÍ ══ -->
+                    <div class="month-label" data-month="zari"><h2>Září 2027</h2></div>
+
+                    <article class="event-card reveal" data-cat="vylety" data-month="zari">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">4</span>
                             <span class="event-date__month">Zář</span>
-                            <span class="event-date__day-name">Čt</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="bike" width="11" height="11" aria-hidden="true"></i> Výlet</span>
+                            <h3 class="event-title">Putování za burčákem po Modrých horách</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 4. 9. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Start: sokolovna, Velké Pavlovice</span>
+                            </div>
+                            <p class="event-desc">Pěšky 19 km nebo na kole 30 km, cestou přes 20 zastavení. Od 9 do 18 hodin.</p>
+                            <a class="event-link" href="https://www.modrehory.cz/krajem-vina-2027-putovani-za-burcakem-po-modrych-horach" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Trasy a registrace
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="zari">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">5</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Místní tradice</span>
+                            <h3 class="event-title">Mariánská pouť na Svatý kopeček</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 5. 9. (neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Svatý kopeček, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Tradiční pouť na kopec nad Mikulovem, od 10.30.</p>
+                            <a class="event-link" href="http://www.farnostimikulovska.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="vylety" data-month="zari">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">5</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="bike" width="11" height="11" aria-hidden="true"></i> Sport</span>
+                            <h3 class="event-title">Hory Bory — cíl štafetového běhu</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 5. 9. (neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Týmy běží 318 km z Beskyd až na Pálavu. Přijďte jim zatleskat do cíle, vyhlášení začíná ve 14.30.</p>
+                            <a class="event-link" href="https://www.horybory.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="zari">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">10–12</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">Pá–Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Vinobraní</span>
+                            <h3 class="event-title">Pálavské vinobraní</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 10. – 12. 9. (pátek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Centrum a amfiteátr, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Největší slavnost podzimu na Pálavě: burčák, hudba a tři dny programu. Ubytování si zamluvte včas.</p>
+                            <a class="event-link" href="https://www.palavske-vinobrani.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="ticket" width="12" height="12" aria-hidden="true"></i> Program a vstupenky
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="zari">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">16–18</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">Čt–So</span>
                         </div>
                         <div class="event-body">
                             <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Víno &amp; Gastro</span>
                             <h3 class="event-title">Burčákové slavnosti Hustopeče</h3>
                             <div class="event-meta">
-                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 17. – 19. 9.</span>
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 16. – 18. 9. (čtvrtek – sobota)</span>
                                 <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Dukelské nám., Hustopeče</span>
                             </div>
-                            <p class="event-desc">Tradiční recesistická slavnost s burčákem, hudebním programem (Čechomor, Mig 21, Ivan Mládek), jarmarkem a ohňovou show. Čt od 16:00, Pá od 18:00, So od 9:00.</p>
+                            <p class="event-desc">Burčák, hudba a jarmark v centru Hustopečí.</p>
+                            <a class="event-link" href="https://www.hustopece.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="zari">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">18</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Víno &amp; Gastro</span>
+                            <h3 class="event-title">Festival bio vín a sýrů</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 18. 9. (sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Náměstí, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Ochutnávka bio vín a sýrů na náměstí, od 10 do 17 hodin.</p>
+                            <a class="event-link" href="https://pro-bio.cz/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="kultura" data-month="zari">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">23–26</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">Čt–Ne</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="landmark" width="11" height="11" aria-hidden="true"></i> Kultura</span>
+                            <h3 class="event-title">Dny židovské kultury</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 23. – 26. 9. (čtvrtek – neděle)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Židovské památky, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Čtyři dny programu v mikulovských židovských památkách.</p>
+                            <a class="event-link" href="https://mikulovskakulturni.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="event-card reveal" data-cat="hudba" data-month="zari">
+                        <div class="event-date" aria-hidden="true">
+                            <span class="event-date__day">28</span>
+                            <span class="event-date__month">Zář</span>
+                            <span class="event-date__day-name">Út</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="music" width="11" height="11" aria-hidden="true"></i> Hudba</span>
+                            <h3 class="event-title">Svatováclavský koncert</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 28. 9. (úterý)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Kostel sv. Václava, Mikulov</span>
+                            </div>
+                            <p class="event-desc">Sváteční koncert v mikulovském kostele, od 18 hodin.</p>
+                            <a class="event-link" href="https://mikulovskakulturni.cz/kalendar-akci" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="external-link" width="12" height="12" aria-hidden="true"></i> Více informací
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ══ ŘÍJEN ══ -->
+                    <div class="month-label" data-month="rijen"><h2>Říjen 2027</h2></div>
+
+                    <article class="event-card reveal" data-cat="gastro" data-month="rijen">
+                        <div class="event-date event-date--sm" aria-hidden="true">
+                            <span class="event-date__day" style="white-space:nowrap">1–2</span>
+                            <span class="event-date__month">Říj</span>
+                            <span class="event-date__day-name">Pá–So</span>
+                        </div>
+                        <div class="event-body">
+                            <span class="event-tag"><i data-lucide="wine" width="11" height="11" aria-hidden="true"></i> Vinobraní</span>
+                            <h3 class="event-title">Valtické vinobraní</h3>
+                            <div class="event-meta">
+                                <span><i data-lucide="calendar" width="12" height="12" aria-hidden="true"></i> 1. – 2. 10. (pátek – sobota)</span>
+                                <span><i data-lucide="map-pin" width="12" height="12" aria-hidden="true"></i> Náměstí Svobody, Valtice</span>
+                            </div>
+                            <p class="event-desc">Vinobraní ve Valticích, tečka za sezónou.</p>
                         </div>
                     </article>
 
