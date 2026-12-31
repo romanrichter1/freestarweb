@@ -9,6 +9,7 @@ const files = [
     "galerie.html",
     "gdpr.html",
     "kalendar.html",
+    "mobilheimy.html",
     "ubytovaci-rad.html",
     "ubytovaci-rad-en.html",
     "ubytovaci-rad-de.html",
